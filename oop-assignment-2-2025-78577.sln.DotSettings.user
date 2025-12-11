@@ -1,0 +1,29 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=216e1a7f_002Dfd9e_002D418f_002Daa00_002D70bd5aa091c0/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="Valid_083Number_ReturnsTrue #2" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;
+  &lt;TestAncestor&gt;
+    &lt;TestId&gt;xUnit::4826ABDB-06EB-4240-8E44-8CF296DB73D5::net9.0::Question1A_Tests.Valid_083Number_ReturnsTrue&lt;/TestId&gt;
+  &lt;/TestAncestor&gt;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=39e1168a_002D9f8d_002D4ae5_002Dbf8e_002D0a2b4d9af805/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="Question2_Tests" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;
+  &lt;TestAncestor&gt;
+    &lt;TestId&gt;xUnit::4826ABDB-06EB-4240-8E44-8CF296DB73D5::net9.0::Question2_Tests&lt;/TestId&gt;
+  &lt;/TestAncestor&gt;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=48587343_002D2fc5_002D4299_002D8388_002D68df4c4037c2/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="Question1A_Tests #2" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;
+  &lt;TestAncestor&gt;
+    &lt;TestId&gt;xUnit::4826ABDB-06EB-4240-8E44-8CF296DB73D5::net9.0::Question1A_Tests&lt;/TestId&gt;
+  &lt;/TestAncestor&gt;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=4ab19ae5_002D9e49_002D498c_002D9536_002Dcfd3eef2b5ec/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="All tests from Solution" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;
+  &lt;Solution /&gt;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=837dad8e_002Dab3d_002D479d_002D91bd_002Ddf2ac581ed21/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="Valid_083Number_ReturnsTrue" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;
+  &lt;TestAncestor&gt;
+    &lt;TestId&gt;xUnit::4826ABDB-06EB-4240-8E44-8CF296DB73D5::net9.0::Question1A_Tests.Valid_083Number_ReturnsTrue&lt;/TestId&gt;
+  &lt;/TestAncestor&gt;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=b742bb5b_002D6147_002D41f1_002D9295_002Dbfcd7f6ee1cb/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="Question1A_Tests" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;
+  &lt;TestAncestor&gt;
+    &lt;TestId&gt;xUnit::4826ABDB-06EB-4240-8E44-8CF296DB73D5::net9.0::Question1A_Tests&lt;/TestId&gt;
+  &lt;/TestAncestor&gt;
+&lt;/SessionState&gt;</s:String></wpf:ResourceDictionary>
